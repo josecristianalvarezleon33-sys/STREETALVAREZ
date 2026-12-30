@@ -1,0 +1,122 @@
+[
+  {
+    "id": "subwoofer-car-audio",
+    "name": "Subwoofer para car audio",
+    "category": "car-audio",
+    "description": "Dale más cuerpo y pegada a tu sistema de sonido para el coche. Compara tamaños, potencia y compatibilidad antes de elegir.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=900&q=85",
+    "imageAlt": "Detalle de un altavoz de audio",
+    "amazonSearch": "subwoofer car audio",
+    "isDeal": true,
+    "isNew": false
+  },
+  {
+    "id": "amplificador-coche",
+    "name": "Amplificador para coche",
+    "category": "car-audio",
+    "description": "Una etapa de amplificación para sacar más partido a tus altavoces. Revisa canales, potencia RMS y espacio disponible en tu vehículo.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1593078166036-7a95d884d770?auto=format&fit=crop&w=900&q=85",
+    "imageAlt": "Equipo de sonido con amplificador",
+    "amazonSearch": "amplificador coche audio",
+    "isDeal": false,
+    "isNew": true
+  },
+  {
+    "id": "auriculares-estudio",
+    "name": "Auriculares de estudio",
+    "category": "dj-musica",
+    "description": "Para escuchar con detalle, preparar sesiones o producir en casa. Compara comodidad, tipo de conexión y respuesta de frecuencia.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=85",
+    "imageAlt": "Auriculares inalámbricos en amarillo y negro",
+    "amazonSearch": "auriculares estudio dj",
+    "isDeal": true,
+    "isNew": false
+  },
+  {
+    "id": "controladora-dj",
+    "name": "Controladora DJ",
+    "category": "dj-musica",
+    "description": "El centro de control para mezclar desde casa o llevar tu set a otro nivel. Comprueba el software compatible y las conexiones.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1571266028243-d220c9c3b9dd?auto=format&fit=crop&w=900&q=85",
+    "imageAlt": "Equipo de música y mezclas",
+    "amazonSearch": "controladora dj",
+    "isDeal": false,
+    "isNew": true
+  },
+  {
+    "id": "altavoz-bluetooth",
+    "name": "Altavoz Bluetooth",
+    "category": "tecnologia",
+    "description": "Música para llevar contigo. Compara autonomía, resistencia al agua, conectividad y potencia para encontrar el compañero ideal.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=900&q=85",
+    "imageAlt": "Altavoz portátil de diseño moderno",
+    "amazonSearch": "altavoz bluetooth portatil",
+    "isDeal": true,
+    "isNew": false
+  },
+  {
+    "id": "teclado-mecanico",
+    "name": "Teclado mecánico",
+    "category": "tecnologia",
+    "description": "Una mejora práctica para jugar o trabajar. Elige el formato, tipo de switch y distribución de teclas que mejor se adapte a ti.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=900&q=85",
+    "imageAlt": "Teclado mecánico con iluminación",
+    "amazonSearch": "teclado mecanico gaming rgb",
+    "isDeal": false,
+    "isNew": true
+  },
+  {
+    "id": "lampara-led",
+    "name": "Iluminación LED ambiente",
+    "category": "hogar",
+    "description": "Añade color y ambiente a tu espacio. Busca opciones regulables y comprueba la longitud y el sistema de montaje.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=85",
+    "imageAlt": "Lámpara de diseño iluminando un espacio",
+    "amazonSearch": "lampara led ambiente rgb",
+    "isDeal": true,
+    "isNew": false
+  },
+  {
+    "id": "herramientas-hogar",
+    "name": "Kit de herramientas",
+    "category": "hogar",
+    "description": "Un básico versátil para proyectos y arreglos cotidianos. Revisa las piezas incluidas y el tipo de uso recomendado.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=900&q=85",
+    "imageAlt": "Herramientas organizadas para proyectos",
+    "amazonSearch": "kit herramientas hogar",
+    "isDeal": false,
+    "isNew": false
+  },
+  {
+    "id": "zapatillas-urbanas",
+    "name": "Zapatillas urbanas",
+    "category": "moda",
+    "description": "Comodidad para el día a día con un look que encaja contigo. Consulta tallas, materiales y disponibilidad en la tienda.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85",
+    "imageAlt": "Zapatilla deportiva roja",
+    "amazonSearch": "zapatillas urbanas hombre mujer",
+    "isDeal": true,
+    "isNew": false
+  },
+  {
+    "id": "sudadera-streetwear",
+    "name": "Sudadera streetwear",
+    "category": "moda",
+    "description": "Una prenda cómoda para completar tu estilo. Comprueba las medidas y la guía de tallas antes de hacer tu pedido.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "imageAlt": "Sudadera de estilo urbano",
+    "amazonSearch": "sudadera streetwear",
+    "isDeal": false,
+    "isNew": true
+  }
+]

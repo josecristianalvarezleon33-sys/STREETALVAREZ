@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#09090c">
+    <meta name="description" content="Descubre audio, música, tecnología, hogar y moda en STREETALVAREZ. Encuentra tus próximos favoritos.">
+    <title>STREETALVAREZ — Tu próximo favorito está aquí</title>
+    <link rel="icon" href="data:,">
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="stylesheet" href="styles.css">
+    <script src="config.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="topline">NOVEDADES Y BUEN SONIDO, TODO EN UN MISMO SITIO</div>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="STREETALVAREZ, inicio">
+        <span class="brand-mark">S<span>A</span></span>
+        <span class="brand-name">STREET<span>ALVAREZ</span></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Navegación principal">
+        <a href="#categorias">Categorías</a>
+        <a href="#destacados">Destacados</a>
+        <a href="#catalogo">Catálogo</a>
+      </nav>
+      <a class="header-cta" href="#catalogo">EXPLORAR <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="live-dot"></span> CULTURA · SONIDO · ESTILO</p>
+          <h1>SUBE EL<br>VOLUMEN<span class="accent">.</span><br><span class="outline-text">BAJA EL RUIDO.</span></h1>
+          <p class="hero-description">Lo que te mueve, en un solo lugar. Explora audio, música, tecnología y mucho más.</p>
+          <a class="primary-button" href="#catalogo">DESCUBRE LA TIENDA <span aria-hidden="true">↘</span></a>
+          <div class="hero-proof"><span class="proof-line"></span> TU PRÓXIMO FAVORITO TE ESTÁ ESPERANDO</div>
+        </div>
+        <div class="hero-art" aria-label="Auriculares de estudio iluminados en neón">
+          <div class="hero-orbit orbit-one"></div>
+          <div class="hero-orbit orbit-two"></div>
+          <div class="hero-image"></div>
+          <div class="hero-sticker"><span>POWER</span><strong>YOUR<br>SOUND</strong><i>✳</i></div>
+          <div class="hero-caption"><span>01 / 06</span><span>STREETALVAREZ<br>SELECTED GOODS</span></div>
+        </div>
+        <div class="hero-index">SA&nbsp; — &nbsp;01</div>
+      </section>
+
+      <section class="category-section section-wrap" id="categorias">
+        <div class="section-heading">
+          <div><p class="eyebrow">ELIGE TU FRECUENCIA</p><h2>EXPLORA <span class="accent">CATEGORÍAS</span></h2></div>
+          <span class="section-index">01 — 06</span>
+        </div>
+        <div class="category-grid" id="category-grid"></div>
+      </section>
+
+      <section class="featured-section" id="destacados">
+        <div class="featured-inner">
+          <div class="featured-copy">
+            <p class="eyebrow"><span class="live-dot"></span> SELECCIÓN STREETALVAREZ</p>
+            <h2>BUENAS<br>VIBRACIONES.<br><span class="accent">MEJORES HALLAZGOS.</span></h2>
+            <p>Ideas para mejorar tu setup, tu espacio y tu día. Mira lo que está llamando la atención.</p>
+            <a class="text-link" href="#catalogo" data-filter-link="ofertas">VER OPORTUNIDADES <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="feature-stamp"><span>SA</span><b>FIND<br>YOUR<br>FREQUENCY</b><i>✳</i></div>
+        </div>
+      </section>
+
+      <section class="catalog-section section-wrap" id="catalogo">
+        <div class="section-heading catalog-heading">
+          <div><p class="eyebrow">EL CATÁLOGO</p><h2>ENCUENTRA <span class="accent">LO TUYO.</span></h2></div>
+          <span class="section-index">02 — SHOP</span>
+        </div>
+        <div class="catalog-tools">
+          <label class="search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <span class="visually-hidden">Buscar productos</span>
+            <input id="product-search" type="search" placeholder="Busca un producto, una marca, una idea..." autocomplete="off">
+            <kbd>⌘ K</kbd>
+          </label>
+          <div class="filter-row" id="category-filters" aria-label="Filtrar por categoría"></div>
+          <p class="results-count" id="results-count" aria-live="polite"></p>
+        </div>
+        <div class="product-grid" id="product-grid"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span>NO MATCH FOUND</span><p>No encontramos productos con esa búsqueda.</p>
+          <button class="text-link" id="clear-search" type="button">LIMPIAR FILTROS ↗</button>
+        </div>
+      </section>
+
+      <section class="newsletter-banner">
+        <span class="newsletter-symbol" aria-hidden="true">✳</span>
+        <div><p class="eyebrow">TODO EMPIEZA CON UNA BUENA IDEA</p><h2>ENCUENTRA TU <span class="accent">FRECUENCIA.</span></h2></div>
+        <a class="primary-button" href="#catalogo">VER NOVEDADES <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#" aria-label="STREETALVAREZ, inicio">
+        <span class="brand-mark">S<span>A</span></span>
+        <span class="brand-name">STREET<span>ALVAREZ</span></span>
+      </a>
+      <p>SONIDO, ESTILO Y TODO LO QUE TE MUEVE.</p>
+      <p class="affiliate-note">Como afiliado de Amazon, STREETALVAREZ puede recibir ingresos por compras que cumplan los requisitos. Los precios y la disponibilidad pueden cambiar; consulta siempre la información actual en Amazon.</p>
+      <span class="copyright">© <span id="current-year"></span> STREETALVAREZ</span>
+    </footer>
+
+    <dialog class="product-dialog" id="product-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" id="dialog-close" type="button" aria-label="Cerrar ficha">×</button>
+      <div id="dialog-content"></div>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
